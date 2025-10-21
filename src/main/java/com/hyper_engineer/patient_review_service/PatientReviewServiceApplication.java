@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class PatientReviewServiceApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(PatientReviewServiceApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(PatientReviewServiceApplication.class, args);
+    }
 
 }
