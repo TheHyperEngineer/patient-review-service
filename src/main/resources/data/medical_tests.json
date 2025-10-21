@@ -1,0 +1,62 @@
+{
+  "HbA1c": {
+    "recommended_frequency_months": 3
+  },
+  "Lipid Panel": {
+    "recommended_frequency_months": 12
+  },
+  "Blood Pressure": {
+    "recommended_frequency_months": 12
+  },
+  "BMP (Basic Metabolic Panel)": {
+    "recommended_frequency_months": 6
+  },
+  "CMP (Comprehensive Metabolic Panel)": {
+    "recommended_frequency_months": 12
+  },
+  "TSH": {
+    "recommended_frequency_months": 12
+  },
+  "Free T4": {
+    "recommended_frequency_months": 12
+  },
+  "Urinalysis": {
+    "recommended_frequency_months": 6
+  },
+  "Urine Albumin/Creatinine Ratio": {
+    "recommended_frequency_months": 12
+  },
+  "CBC": {
+    "recommended_frequency_months": 12
+  },
+  "ALT": {
+    "recommended_frequency_months": 12
+  },
+  "AST": {
+    "recommended_frequency_months": 12
+  },
+  "Vitamin D": {
+    "recommended_frequency_months": 12
+  },
+  "CRP (hs-CRP)": {
+    "recommended_frequency_months": 12
+  },
+  "EKG": {
+    "recommended_frequency_months": 12
+  },
+  "A1c Point-of-Care": {
+    "recommended_frequency_months": 3
+  },
+  "Pulmonary Function Test": {
+    "recommended_frequency_months": 12
+  },
+  "Bone Density (DEXA)": {
+    "recommended_frequency_months": 24
+  },
+  "Prostate Specific Antigen (PSA)": {
+    "recommended_frequency_months": 12
+  },
+  "Liver Fibrosis Panel": {
+    "recommended_frequency_months": 24
+  }
+}
